@@ -1,0 +1,156 @@
+/* --- BỔ SUNG CHO TRANG DANH MỤC (danh-muc.html) --- */
+
+.category-page-content {
+    padding: 40px 0;
+    min-height: 600px;
+}
+
+/* Phần trang trí tiêu đề đặc biệt */
+.page-header-decoration {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.plant-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 5px;
+    color: #6da34d; /* Màu xanh của icon cây */
+    font-size: 32px;
+}
+
+/* Tạo đường kẻ nâu giả lập cái kệ */
+.shelf-line {
+    width: 300px;
+    height: 4px;
+    background-color: #8d6e63; /* Màu nâu đất */
+    margin: 0 auto 20px auto;
+    border-radius: 2px;
+}
+
+.page-heading {
+    font-size: 36px;
+    font-weight: 900; /* Chữ siêu đậm */
+    color: #76bd22; /* Màu xanh nõn chuối giống hệt ảnh */
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+/* --- ABOUT PAGE STYLES --- */
+.about-container {
+    padding: 40px 0;
+}
+
+.about-main-title {
+    text-align: center;
+    color: #7ab548;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.about-content-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+}
+
+.about-banner img, 
+.about-bottom-image img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+.about-text-section {
+    padding: 30px 40px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.about-text-section h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 20px 0 10px 0;
+}
+
+.about-text-section p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* Định dạng danh sách bullet */
+.about-list {
+    list-style: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.about-list li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Định dạng danh sách số */
+.about-services {
+    list-style: decimal;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.about-services li {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.about-bottom-image {
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 60px;
+}
+
+/* --- TESTIMONIALS --- */
+.underline {
+    width: 60px;
+    height: 3px;
+    background-color: #8bc34a;
+    margin: -30px auto 40px; /* Căn chỉnh gạch chân dưới tiêu đề */
+}
+
+.review-card {
+    background-color: #f1fcf5; /* Nền xanh nhạt review */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.avatar i {
+    font-size: 40px;
+    color: #006f3c;
+}
+
+.user-info h4 { font-size: 16px; margin-bottom: 2px; }
+.user-info span { font-size: 12px; color: #777; }
+
+.stars {
+    color: #ffc107; /* Vàng ngôi sao */
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.quote {
+    font-style: italic;
+    color: #555;
+    font-size: 14px;
+}

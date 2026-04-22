@@ -1,0 +1,119 @@
+/* --- CATEGORIES & PRODUCTS --- */
+.cat-card, .product-card {
+    text-align: center;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    transition: transform 0.3s ease;
+    background: #fff;
+}
+
+.cat-card:hover, .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cat-card img, .product-card .p-img img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.cat-card h3 {
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+}
+
+.product-card h3 {
+    color: #7ab548; /* Màu xanh tên sản phẩm */
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #dc3545; /* Màu đỏ giá */
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* --- CATEGORY CARD HOVER EFFECTS --- */
+.cat-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.cat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.cat-card:hover img {
+    transform: scale(1.05);
+}
+
+.category-grid-layout .cat-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.category-grid-layout .cat-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent 0%, rgba(76, 175, 80, 0.1) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.category-grid-layout .cat-card:hover::after {
+    opacity: 1;
+}
+
+/* Tinh chỉnh lưới danh mục cho trang này */
+.category-grid-layout {
+    margin-bottom: 50px;
+}
+
+.category-grid-layout .cat-card {
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.category-grid-layout .cat-card img {
+    height: 300px; /* Ảnh trang danh mục lớn hơn một chút */
+    transition: transform 0.5s ease;
+}
+
+.category-grid-layout .cat-card:hover img {
+    transform: scale(1.05); /* Zoom ảnh nhẹ khi hover */
+}
+
+.category-grid-layout .cat-card h3 {
+    padding: 15px 0;
+    font-size: 20px;
+    color: #2e7d32; /* Màu xanh đậm cho tên danh mục */
+}
+
+/* CSS CHO TRANG DANH MỤC CON */
+.sub-category-title {
+    text-align: center;
+    color: #7ab548; /* Màu xanh lá mạ tiêu chuẩn */
+    font-size: 32px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin: 40px 0;
+    letter-spacing: 1px;
+}
+
+.product-card .price {
+    color: #dc3545; /* Đỏ tươi */
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 5px;
+}

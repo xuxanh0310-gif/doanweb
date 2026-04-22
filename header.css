@@ -1,0 +1,182 @@
+/* --- CHECKOUT PAGE STYLES --- */
+.checkout-page {
+    padding: 40px 0;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px; /* Cột sản phẩm rộng, cột form 380px */
+    gap: 30px;
+}
+
+/* Sản phẩm mini trong trang đặt hàng */
+.product-card.mini {
+    padding: 10px;
+    border: 1px solid #eee;
+    position: relative;
+}
+
+.product-card.mini img {
+    height: 150px; /* Nhỏ hơn trang danh mục */
+}
+
+.product-card.mini h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+.product-card.mini .price {
+    font-size: 16px;
+}
+
+/* Sidebar bên phải */
+.checkout-box {
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.box-title {
+    text-align: center;
+    color: #2e7d32;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #333;
+    padding-top: 15px;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+/* Form inputs */
+.order-form input, 
+.order-form textarea {
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px; /* Bo tròn theo thiết kế */
+    outline: none;
+    font-family: inherit;
+}
+
+.order-form textarea {
+    border-radius: 15px;
+    resize: none;
+}
+
+/* Nút xác nhận/đặt hàng */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-btn, .confirm-btn {
+    background-color: #388e3c; /* Màu xanh lá đặc trưng của nút */
+}
+
+.btn-submit:hover {
+    background-color: #2e7d32;
+    filter: brightness(1.1);
+}
+
+/* Responsive cho tablet/mobile */
+@media (max-width: 992px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- CART STYLES --- */
+.empty-cart {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 2px dashed #ddd;
+}
+
+.empty-cart h3 {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.empty-cart p {
+    color: #999;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.empty-cart .btn-hero {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.empty-cart .btn-hero:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+}
+
+.empty-cart-summary {
+    text-align: center;
+    padding: 20px;
+    color: #999;
+    font-style: italic;
+}
+
+.remove-item {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+
+.product-card.mini:hover .remove-item {
+    opacity: 1;
+}
+
+.remove-item:hover {
+    background: #c0392b;
+    transform: scale(1.1);
+}

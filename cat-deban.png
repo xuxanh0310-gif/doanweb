@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu - Hồn Việt</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-gray">
+
+    <header class="header">
+        <div class="container header-top">
+            <div class="logo"><a href="index.html">HỒN VIỆT</a></div>
+            <div class="search-box"><input type="text" placeholder="Từ khóa"></div>
+            <div class="header-actions">
+                <a href="dang-nhap.html" class="btn-pill btn-dark"><i class="fas fa-user"></i> Đăng ký</a>
+                <a href="dat-hang.html" class="btn-pill btn-dark"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="cat-btn">DANH MỤC SẢN PHẨM</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">TRANG CHỦ</a></li>
+                    <li><a href="gioi-thieu.html" class="active">GIỚI THIỆU</a></li>
+                    <li><a href="danh-muc.html">SẢN PHẨM</a></li>
+                    <li><a href="dat-hang.html">ĐẶT HÀNG</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container about-container">
+        <h1 class="about-main-title">GIỚI THIỆU</h1>
+
+        <article class="about-content-card">
+            <div class="about-banner">
+                <img src="image/banner-planting.png" alt="Phủ xanh tương lai">
+            </div>
+
+            <div class="about-text-section">
+                <h3>Giới thiệu về Hồn Việt</h3>
+                <p>Hồn Việt được thành lập với sứ mệnh mang linh hồn của thiên nhiên và nét đẹp văn hóa vào không gian sống hiện đại. Chúng tôi tin rằng, mỗi chậu cây hay sản phẩm tại Hồn Việt không chỉ là vật trang trí, mà còn là nguồn năng lượng xanh, mang lại sự bình an và thịnh vượng cho gia chủ.</p>
+                <p>Đến với Hồn Việt, quý khách không chỉ tìm thấy những sản phẩm chất lượng mà còn nhận được sự chia sẻ tận tình về kiến thức chăm sóc và phong thủy. Chúng tôi cam kết đồng hành cùng khách hàng ngay cả sau khi sản phẩm đã rời cửa hàng.</p>
+
+                <h3>Tại sao nên chọn Hồn Việt?</h3>
+                <ul class="about-list">
+                    <li><strong>Tiên phong chất lượng:</strong> Đơn vị uy tín hàng đầu trong lĩnh vực cây cảnh và giải pháp xanh online.</li>
+                    <li><strong>Phủ sóng rộng khắp:</strong> Hệ thống cơ sở tại các thành phố lớn, sẵn sàng phục vụ mọi nhu cầu nhanh chóng.</li>
+                    <li><strong>Bảo hành tin cậy:</strong> Chính sách bảo hành từ 7 đến 30 ngày (tùy loại sản phẩm), đảm bảo cây khỏe mạnh, không ủ bệnh.</li>
+                    <li><strong>Hỗ trợ trọn đời:</strong> Tư vấn kỹ thuật và giải đáp thắc mắc miễn phí trọn đời, dù bạn có mua hàng tại shop hay không.</li>
+                </ul>
+
+                <h3>Các dịch vụ trọng tâm của Hồn Việt</h3>
+                <ol class="about-services">
+                    <li><strong>Cung cấp Cây cảnh chuyên nghiệp:</strong> Chuyên các dòng cây để bàn, cây văn phòng, cây nội thất và cây phong thủy được tuyển chọn kỹ lưỡng.</li>
+                    <li><strong>Dịch vụ Chăm sóc tận nơi:</strong> Nhận chăm sóc, bảo dưỡng cây xanh định kỳ cho văn phòng, tòa nhà và hộ gia đình.</li>
+                    <li><strong>Thiết kế & Thi công không gian xanh:</strong> Tư vấn bố trí, thiết kế cảnh quan giúp tối ưu hóa không gian sống và làm việc.</li>
+                </ol>
+
+                <p class="about-closing">Với bề dày kinh nghiệm và sự tận tâm, Hồn Việt tự hào là đối tác tin cậy của nhiều doanh nghiệp lớn, khách sạn, quán cafe và hàng ngàn khách hàng cá nhân trên toàn quốc.</p>
+            </div>
+        </article>
+
+        <div class="about-bottom-image">
+            <img src="image/planting-hands.png" alt="Đôi bàn tay trồng cây">
+        </div>
+    </main>
+
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <div class="news-text">
+                <h3>Nhận Khuyến Mại & Tin Tức</h3>
+                <p>Đăng ký email để nhận ưu đãi độc quyền, mẹo chăm sóc cây và tin tức mới nhất.</p>
+            </div>
+            <div class="news-form"><input type="email" placeholder="Nhập email của bạn......."></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Web Cây Cảnh</h3>
+                <p>Chuyên cung cấp cây cảnh nội thất, ngoại thất, cây văn phòng, cây phong thủy uy tín nhất Việt Nam.</p>
+                <p>Hotline: 0909.999.999</p>
+                <p>Email: nhom18@webcaycanh.com</p>
+                <p>Địa chỉ: Số 17 ngõ 20 Nguyễn Kiệm, TP Vinh, Việt Nam</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-product">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName"></h2>
+                    <div class="modal-price">
+                        <span class="price-current" id="modalProductPrice"></span>
+                    </div>
+                    
+                    <div class="modal-description">
+                        <h3>Mô tả sản phẩm</h3>
+                        <p id="modalProductDescription"></p>
+                    </div>
+                    
+                    <div class="modal-specifications">
+                        <h3>Thông tin chi tiết</h3>
+                        <ul id="modalProductSpecs"></ul>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <div class="quantity-selector">
+                            <label>Số lượng:</label>
+                            <div class="quantity-controls">
+                                <button onclick="decreaseQuantity()">-</button>
+                                <input type="number" id="productQuantity" value="1" min="1" max="99">
+                                <button onclick="increaseQuantity()">+</button>
+                            </div>
+                        </div>
+                        
+                        <div class="modal-buttons">
+                            <button class="btn-add-to-cart" onclick="addToCart()">
+                                <i class="fas fa-shopping-cart"></i> Thêm vào giỏ hàng
+                            </button>
+                            <button class="btn-buy-now" onclick="buyNow()">
+                                <i class="fas fa-bolt"></i> Đặt hàng ngay
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

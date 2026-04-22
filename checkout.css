@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cây Văn Phòng - Hồn Việt</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-top">
+            <div class="logo"><a href="index.html">HỒN VIỆT</a></div>
+            <div class="search-box"><input type="text" placeholder="Từ khóa"></div>
+            <div class="header-actions">
+                <a href="dang-nhap.html" class="btn-pill btn-dark"><i class="fas fa-user"></i> Đăng ký</a>
+                <a href="dat-hang.html" class="btn-pill btn-dark"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="cat-btn">DANH MỤC SẢN PHẨM</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">TRANG CHỦ</a></li>
+                    <li><a href="gioi-thieu.html">GIỚI THIỆU</a></li>
+                    <li><a href="danh-muc.html" class="active">SẢN PHẨM</a></li>
+                    <li><a href="dat-hang.html">ĐẶT HÀNG</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container section">
+    <h1 class="sub-category-title">CÂY TREO</h1>
+    <div class="grid-3-col">
+        <div class="product-card">
+            <div class="p-img"><img src="image/tr-sendagiot.png" alt="Cây Sen Đá Giọt Sương"></div>
+            <h3>Cây Sen Đá Giọt Sương</h3>
+            <p class="price">149,000đ</p>
+        </div>
+        <div class="product-card">
+            <div class="p-img"><img src="image/tr-lanhatdua.png" alt="Cây Lan Hạt Dưa"></div>
+            <h3>Cây Lan Hạt Dưa</h3>
+            <p class="price">152,000đ</p>
+        </div>
+        <div class="product-card">
+            <div class="p-img"><img src="image/tr-thuongxuan.png" alt="Cây Thường Xuân"></div>
+            <h3>Cây Thường Xuân</h3>
+            <p class="price">149,000đ</p>
+        </div>
+        <div class="product-card">
+            <div class="p-img"><img src="image/tr-tuongcay.png" alt="Tường Cây Xanh"></div>
+            <h3>Tường Cây Xanh</h3>
+            <p class="price">749,000đ</p>
+        </div>
+        <div class="product-card">
+            <div class="p-img"><img src="image/tr-thienly.png" alt="Cây Hoa Thiên Lý"></div>
+            <h3>Cây Hoa Thiên Lý</h3>
+            <p class="price">219,000đ</p>
+        </div>
+        <div class="product-card">
+            <div class="p-img"><img src="image/tr-tigon.png" alt="Cây Hoa Tigon"></div>
+            <h3>Cây Hoa Tigon</h3>
+            <p class="price">149,000đ</p>
+        </div>
+    </div>
+</main>
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <div class="news-text">
+                <h3>Nhận Khuyến Mại & Tin Tức</h3>
+                <p>Đăng ký email để nhận ưu đãi độc quyền...</p>
+            </div>
+            <div class="news-form"><input type="email" placeholder="Nhập email của bạn......."></div>
+        </div>
+    </section>
+
+     <footer>
+        <div class="container">
+            <h3>Web Cây Cảnh</h3>
+            <p><strong>Chuyên cung cấp cây cảnh nội thất, ngoại thất, cây văn phòng, cây phong thủy uy tín nhất Việt Nam.</strong></p>
+            <p>Hotline: 0909.999.999</p>
+            <p>Email: nhom18@webcaycanh.com</p>
+            <p>Địa chỉ: Số 17 ngõ 20 Nguyễn Kiệm, TP Vinh, Việt Nam</p>
+        </div>
+    </footer>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-product">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName"></h2>
+                    <div class="modal-price">
+                        <span class="price-current" id="modalProductPrice"></span>
+                    </div>
+                    
+                    <div class="modal-description">
+                        <h3>Mô tả sản phẩm</h3>
+                        <p id="modalProductDescription"></p>
+                    </div>
+                    
+                    <div class="modal-specifications">
+                        <h3>Thông tin chi tiết</h3>
+                        <ul id="modalProductSpecs"></ul>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <div class="quantity-selector">
+                            <label>Số lượng:</label>
+                            <div class="quantity-controls">
+                                <button onclick="decreaseQuantity()">-</button>
+                                <input type="number" id="productQuantity" value="1" min="1" max="99">
+                                <button onclick="increaseQuantity()">+</button>
+                            </div>
+                        </div>
+                        
+                        <div class="modal-buttons">
+                            <button class="btn-add-to-cart" onclick="addToCart()">
+                                <i class="fas fa-shopping-cart"></i> Thêm vào giỏ hàng
+                            </button>
+                            <button class="btn-buy-now" onclick="buyNow()">
+                                <i class="fas fa-bolt"></i> Đặt hàng ngay
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+/* --- FOOTER --- */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 50px 0;
+    font-size: 14px;
+}
+
+footer h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+/* --- NEWSLETTER --- */
+.newsletter {
+    background-color: #6cc070; /* Xanh nền newsletter */
+    padding: 40px 0;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.newsletter-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.news-text h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #000; /* Tiêu đề màu đen như ảnh */
+}
+
+.news-text p {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.news-form input {
+    width: 350px;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}

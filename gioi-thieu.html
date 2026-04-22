@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập & Liên Hệ - Hồn Việt</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-gray">
+
+    <header class="header">
+        <div class="container header-top">
+            <div class="logo"><a href="index.html">HỒN VIỆT</a></div>
+            <div class="search-box">
+                <input type="text" placeholder="Từ khóa">
+            </div>
+            <div class="header-actions">
+                <a href="dang-nhap.html" class="btn-pill btn-dark"><i class="fas fa-user"></i> Đăng ký</a>
+                <a href="dat-hang.html" class="btn-pill btn-dark"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="cat-btn">DANH MỤC SẢN PHẨM</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">TRANG CHỦ</a></li>
+                    <li><a href="gioi-thieu.html">GIỚI THIỆU</a></li>
+                    <li><a href="danh-muc.html">SẢN PHẨM</a></li>
+                    <li><a href="dat-hang.html">ĐẶT HÀNG</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="login-container">
+        <h1 class="login-title">ĐĂNG NHẬP</h1>
+        <form class="login-form">
+            <div class="form-group">
+                <label>Số điện thoại hoặc Email:</label>
+                <input type="text" placeholder="Nhập số điện thoại hoặc email.....">
+            </div>
+            <div class="form-group">
+                <label>Mật khẩu:</label>
+                <input type="password" placeholder="Nhập mật khẩu......">
+                <div class="forgot-pwd"><a href="#">Quên mật khẩu</a></div>
+            </div>
+            <button type="submit" class="btn-login">Đăng nhập</button>
+        </form>
+        <div class="login-footer">
+            <div class="divider-line"></div>
+            <p>Chưa có tài khoản? <a href="javascript:void(0)" onclick="showRegistrationForm()">Đăng ký ngay</a></p>
+        </div>
+    </main>
+
+    <!-- Registration Form (Hidden by default) -->
+    <main class="login-container" id="registrationSection" style="display: none;">
+        <h1 class="login-title">ĐĂNG KÝ</h1>
+        <form class="login-form" id="registrationForm">
+            <div class="form-group">
+                <label>Họ và tên:</label>
+                <input type="text" placeholder="Nhập họ và tên..." required>
+            </div>
+            <div class="form-group">
+                <label>Số điện thoại:</label>
+                <input type="tel" placeholder="Nhập số điện thoại..." required>
+            </div>
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email" placeholder="Nhập email..." required>
+            </div>
+            <div class="form-group">
+                <label>Mật khẩu:</label>
+                <input type="password" placeholder="Nhập mật khẩu..." required>
+            </div>
+            <div class="form-group">
+                <label>Xác nhận mật khẩu:</label>
+                <input type="password" placeholder="Nhập lại mật khẩu..." required>
+            </div>
+            <button type="submit" class="btn-login">Đăng ký</button>
+        </form>
+        <div class="login-footer">
+            <div class="divider-line"></div>
+            <p>Đã có tài khoản? <a href="#" onclick="showLoginForm()">Đăng nhập ngay</a></p>
+        </div>
+    </main>
+
+    <section class="container contact-section">
+        <div class="contact-layout">
+            <aside class="contact-info-card">
+                <h3>Thông tin cửa hàng</h3>
+                <div class="info-content">
+                    <p><strong>Địa chỉ:</strong> 123 Đường Nguyễn Kiệm, TP Vinh</p>
+                    <p><strong>Hotline/Zalo:</strong> 0909.999.999 - 0988.886.838</p>
+                    <p><strong>Email:</strong> nhom18@gmail.com</p>
+                    <p><strong>Giờ làm việc:</strong> 8h00 - 21h30 (cả T7, CN)</p>
+                </div>
+                <div class="info-divider"></div>
+            </aside>
+
+            <div class="contact-form-container">
+                <h2 class="form-main-title">Gửi tin nhắn cho chúng tôi</h2>
+                <form class="message-form">
+                    <div class="form-group-contact">
+                        <label>Họ và tên</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group-contact">
+                        <label>Số điện thoại</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group-contact">
+                        <label>Email</label>
+                        <input type="email">
+                    </div>
+                    <div class="form-group-contact">
+                        <label>Nội dung liên hệ</label>
+                        <textarea rows="6"></textarea>
+                    </div>
+                    <button type="submit" class="btn-send-message">Gửi tin nhắn</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <div class="news-text">
+                <h3>Nhận Khuyến Mại & Tin Tức</h3>
+                <p>Đăng ký email để nhận ưu đãi độc quyền...</p>
+            </div>
+            <div class="news-form"><input type="email" placeholder="Nhập email của bạn......."></div>
+        </div>
+    </section>
+
+     <footer>
+        <div class="container">
+            <h3>Web Cây Cảnh</h3>
+            <p><strong>Chuyên cung cấp cây cảnh nội thất, ngoại thất, cây văn phòng, cây phong thủy uy tín nhất Việt Nam.</strong></p>
+            <p>Hotline: 0909.999.999</p>
+            <p>Email: nhom18@webcaycanh.com</p>
+            <p>Địa chỉ: Số 17 ngõ 20 Nguyễn Kiệm, TP Vinh, Việt Nam</p>
+        </div>
+    </footer>
+
+    <!-- Success Dialog -->
+    <div id="successDialog" class="success-dialog">
+        <div class="dialog-overlay" onclick="closeSuccessDialog()"></div>
+        <div class="dialog-content">
+            <div class="dialog-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Gửi tin nhắn thành công!</h3>
+            <p>Chúng tôi đã tiếp nhận thông tin và sẽ liên hệ lại với bạn nhanh chóng.</p>
+            <button class="btn-dialog-close" onclick="closeSuccessDialog()">Đóng</button>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-product">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName"></h2>
+                    <div class="modal-price">
+                        <span class="price-current" id="modalProductPrice"></span>
+                    </div>
+                    
+                    <div class="modal-description">
+                        <h3>Mô tả sản phẩm</h3>
+                        <p id="modalProductDescription"></p>
+                    </div>
+                    
+                    <div class="modal-specifications">
+                        <h3>Thông tin chi tiết</h3>
+                        <ul id="modalProductSpecs"></ul>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <div class="quantity-selector">
+                            <label>Số lượng:</label>
+                            <div class="quantity-controls">
+                                <button onclick="decreaseQuantity()">-</button>
+                                <input type="number" id="productQuantity" value="1" min="1" max="99">
+                                <button onclick="increaseQuantity()">+</button>
+                            </div>
+                        </div>
+                        
+                        <div class="modal-buttons">
+                            <button class="btn-add-to-cart" onclick="addToCart()">
+                                <i class="fas fa-shopping-cart"></i> Thêm vào giỏ hàng
+                            </button>
+                            <button class="btn-buy-now" onclick="buyNow()">
+                                <i class="fas fa-bolt"></i> Đặt hàng ngay
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // User Authentication System
+        class UserAuth {
+            constructor() {
+                this.currentUser = this.getCurrentUser();
+                this.initializeAuth();
+            }
+
+            getCurrentUser() {
+                const userData = localStorage.getItem('currentUser');
+                return userData ? JSON.parse(userData) : null;
+            }
+
+            setCurrentUser(user) {
+                localStorage.setItem('currentUser', JSON.stringify(user));
+                this.currentUser = user;
+            }
+
+            logout() {
+                localStorage.removeItem('currentUser');
+                this.currentUser = null;
+                this.updateUI();
+            }
+
+            initializeAuth() {
+                this.updateUI();
+                this.setupEventListeners();
+            }
+
+            updateUI() {
+                if (this.currentUser) {
+                    // Update header to show logged in user
+                    const headerActions = document.querySelector('.header-actions');
+                    if (headerActions) {
+                        headerActions.innerHTML = `
+                            <span class="user-welcome">Xin chào, ${this.currentUser.name}</span>
+                            <a href="javascript:void(0)" class="btn-pill btn-dark" onclick="userAuth.logout()">
+                                <i class="fas fa-sign-out-alt"></i> Đăng xuất
+                            </a>
+                            <a href="dat-hang.html" class="btn-pill btn-dark">
+                                <i class="fas fa-shopping-cart"></i> Giỏ hàng
+                            </a>
+                        `;
+                    }
+                }
+            }
+
+            setupEventListeners() {
+                // Login form
+                const loginForm = document.querySelector('.login-form');
+                if (loginForm) {
+                    loginForm.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        this.handleLogin();
+                    });
+                }
+
+                // Message form
+                const messageForm = document.querySelector('.message-form');
+                if (messageForm) {
+                    messageForm.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        this.handleMessage();
+                    });
+                }
+
+                // Registration form
+                const registrationForm = document.getElementById('registrationForm');
+                if (registrationForm) {
+                    registrationForm.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        this.processRegistration();
+                    });
+                }
+            }
+
+            handleLogin() {
+                const emailOrPhone = document.querySelector('.login-form input[type="text"]').value;
+                const password = document.querySelector('.login-form input[type="password"]').value;
+
+                if (!emailOrPhone || !password) {
+                    alert('Vui lòng nhập đầy đủ thông tin!');
+                    return;
+                }
+
+                // Check if user exists in database
+                const users = JSON.parse(localStorage.getItem('users') || '[]');
+                const existingUser = users.find(u => 
+                    (u.email && u.email === emailOrPhone) || 
+                    (u.phone && u.phone === emailOrPhone)
+                );
+
+                if (!existingUser) {
+                    alert('Tài khoản không tồn tại! Vui lòng kiểm tra lại email/số điện thoại hoặc đăng ký tài khoản mới.');
+                    return;
+                }
+
+                // Verify password
+                if (existingUser.password !== password) {
+                    alert('Mật khẩu không đúng! Vui lòng thử lại.');
+                    return;
+                }
+
+                // Login successful
+                this.setCurrentUser(existingUser);
+                
+                // Migrate cart from temporary to user-specific
+                this.migrateCartToUser(existingUser.id);
+                
+                alert('Đăng nhập thành công!');
+                window.location.href = 'index.html';
+            }
+
+            saveUser(user) {
+                const users = JSON.parse(localStorage.getItem('users') || '[]');
+                const existingUserIndex = users.findIndex(u => u.email === user.email || u.phone === user.phone);
+                
+                if (existingUserIndex >= 0) {
+                    users[existingUserIndex] = user;
+                } else {
+                    users.push(user);
+                }
+                
+                localStorage.setItem('users', JSON.stringify(users));
+            }
+
+            handleMessage() {
+                const name = document.querySelector('.message-form input[type="text"]').value;
+                const phone = document.querySelectorAll('.message-form input[type="text"]')[1].value;
+                const email = document.querySelector('.message-form input[type="email"]').value;
+                const content = document.querySelector('.message-form textarea').value;
+
+                if (!name || !phone || !email || !content) {
+                    alert('Vui lòng nhập đầy đủ thông tin!');
+                    return;
+                }
+
+                // Save message to localStorage
+                const message = {
+                    id: Date.now(),
+                    name: name,
+                    phone: phone,
+                    email: email,
+                    content: content,
+                    timestamp: new Date().toISOString(),
+                    userId: this.currentUser ? this.currentUser.id : null
+                };
+
+                const messages = JSON.parse(localStorage.getItem('messages') || '[]');
+                messages.push(message);
+                localStorage.setItem('messages', JSON.stringify(messages));
+
+                // Show success dialog
+                showSuccessDialog();
+
+                // Clear form
+                document.querySelector('.message-form').reset();
+            }
+
+            processRegistration() {
+                const name = document.querySelector('#registrationForm input[type="text"]').value;
+                const phone = document.querySelector('#registrationForm input[type="tel"]').value;
+                const email = document.querySelector('#registrationForm input[type="email"]').value;
+                const password = document.querySelector('#registrationForm input[type="password"]').value;
+                const confirmPassword = document.querySelectorAll('#registrationForm input[type="password"]')[1].value;
+                
+                if (!name || !phone || !email || !password || !confirmPassword) {
+                    alert('Vui lòng nhập đầy đủ thông tin!');
+                    return;
+                }
+
+                if (password !== confirmPassword) {
+                    alert('Mật khẩu xác nhận không khớp!');
+                    return;
+                }
+
+                // Check if user already exists
+                const users = JSON.parse(localStorage.getItem('users') || '[]');
+                const existingUser = users.find(u => u.email === email || u.phone === phone);
+                
+                if (existingUser) {
+                    alert('Tài khoản này đã tồn tại! Vui lòng sử dụng email hoặc số điện thoại khác.');
+                    return;
+                }
+
+                // Create new user
+                const user = {
+                    id: Date.now(),
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    password: password,
+                    createdAt: new Date().toISOString()
+                };
+
+                // Save user
+                users.push(user);
+                localStorage.setItem('users', JSON.stringify(users));
+                
+                // Auto login after registration
+                this.setCurrentUser(user);
+                alert('Đăng ký thành công!');
+                window.location.href = 'index.html';
+            }
+
+            migrateCartToUser(userId) {
+                // Get temporary cart
+                const tempCart = JSON.parse(localStorage.getItem('cart') || '[]');
+                
+                if (tempCart.length > 0) {
+                    // Get user's existing cart
+                    let userCart = JSON.parse(localStorage.getItem(`cart_${userId}`) || '[]');
+                    
+                    // Merge temporary cart with user cart
+                    userCart = [...userCart, ...tempCart];
+                    
+                    // Save merged cart
+                    localStorage.setItem(`cart_${userId}`, JSON.stringify(userCart));
+                    
+                    // Clear temporary cart
+                    localStorage.removeItem('cart');
+                    
+                    alert(`Đã chuyển ${tempCart.length} sản phẩm từ giỏ hàng tạm vào giỏ hàng của bạn!`);
+                }
+            }
+        }
+
+        // Success Dialog Functions
+        function showSuccessDialog() {
+            document.getElementById('successDialog').style.display = 'flex';
+        }
+
+        function closeSuccessDialog() {
+            document.getElementById('successDialog').style.display = 'none';
+        }
+
+        // Form switching functions
+        function showRegistrationForm() {
+            document.querySelector('.login-container').style.display = 'none';
+            document.getElementById('registrationSection').style.display = 'block';
+        }
+
+        function showLoginForm() {
+            document.getElementById('registrationSection').style.display = 'none';
+            document.querySelector('.login-container').style.display = 'block';
+        }
+
+        function saveCartForUser(cart) {
+            if (userAuth.currentUser) {
+                localStorage.setItem(`cart_${userAuth.currentUser.id}`, JSON.stringify(cart));
+            }
+        }
+
+        function loadCartForUser() {
+            if (userAuth.currentUser) {
+                const userCart = localStorage.getItem(`cart_${userAuth.currentUser.id}`);
+                return userCart ? JSON.parse(userCart) : [];
+            }
+            return JSON.parse(localStorage.getItem('cart') || '[]');
+        }
+
+        // Override cart functions to use user-specific storage
+        const originalAddToCart = window.addToCart;
+        window.addToCart = function() {
+            originalAddToCart();
+            const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+            saveCartForUser(cart);
+        };
+
+        // Initialize UserAuth
+        const userAuth = new UserAuth();
+    </script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>

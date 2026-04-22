@@ -1,0 +1,198 @@
+/* --- HEADER --- */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    border: 2px solid #333;
+    padding: 10px 20px;
+    border-radius: 50px; /* Bo tròn như hình */
+    display: inline-block;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 400px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Search Results Dropdown */
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-height: 400px;
+    overflow-y: auto;
+    z-index: 1000;
+    margin-top: 5px;
+    display: none;
+}
+
+.search-results.active {
+    display: block;
+}
+
+.search-results-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: background-color 0.2s;
+}
+
+.search-results-item:hover {
+    background-color: #f5f5f5;
+}
+
+.search-results-item:last-child {
+    border-bottom: none;
+}
+
+.search-results-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.search-results-item-info {
+    flex: 1;
+}
+
+.search-results-item-info h4 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.search-results-item-info .price {
+    font-size: 13px;
+    color: #006f3c;
+    font-weight: 600;
+}
+
+.search-results-empty {
+    padding: 20px;
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+}
+
+.search-results-header {
+    padding: 10px 20px;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+    font-size: 12px;
+    color: #666;
+    font-weight: 600;
+}
+
+.search-results-item-info h4 mark {
+    background-color: #ffeb3b;
+    color: #333;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-pill {
+    background-color: #006f3c; /* Xanh đậm nút */
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.btn-pill:hover { background-color: #005a30; }
+
+/* --- NAVIGATION --- */
+.navbar {
+    background-color: #9cb86d; /* Màu xanh cốm của thanh menu */
+    height: 50px;
+    position: relative;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    position: relative;
+}
+
+.cat-btn {
+    background-color: #3c9444; /* Xanh lá đậm nút danh mục */
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    margin-left: 250px; /* Đẩy menu sang phải tránh nút danh mục */
+    gap: 30px;
+}
+
+.nav-links li a {
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #000;
+}
+
+/* Active menu link */
+.nav-links li a.active {
+    color: #fff; /* Highlight mục đang chọn nếu cần */
+    border-bottom: 2px solid #fff;
+}
+
+/* --- USER AUTH STYLES --- */
+.user-welcome {
+    display: inline-block;
+    padding: 8px 15px;
+    background: rgba(76, 175, 80, 0.1);
+    color: #4CAF50;
+    border-radius: 20px;
+    font-weight: 500;
+    margin-right: 10px;
+    font-size: 14px;
+}
